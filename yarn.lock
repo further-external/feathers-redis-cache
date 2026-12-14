@@ -6427,8 +6427,9 @@ write@1.0.3:
     mkdirp "^0.5.1"
 
 ws@^5.2.0:
-  version "5.2.2"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-5.2.2.tgz#dffef14866b8e8dc9133582514d1befaf96e980f"
+  version "5.2.9"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-5.2.9.tgz#4983ca769524b8552a3c5167362945e938adf030"
+  integrity sha512-JZ4psBnTQop/fqcGAmqqoOugblyx3uEHwwWKAwdFxOzxu0pbLHVifL57i0beW6PYWe5fzi3Tc7ZdPx3bJAioQQ==
   dependencies:
     async-limiter "~1.0.0"
 
